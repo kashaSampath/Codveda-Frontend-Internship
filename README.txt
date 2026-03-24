@@ -1,17 +1,20 @@
-Codveda Frontend Development Internship
+# Codveda Frontend Development Internship
 
-Level 1 Tasks Completed:
+## Completed Tasks
 
-Task 1: Responsive Landing Page
-Task 2: Interactive Form Validation
+### Task 1 – Responsive Landing Page
+Created a responsive landing page using HTML and CSS with navigation bar, hero section and features section.
 
-Technologies Used:
-HTML
-CSS
-JavaScript
+### Task 2 – Interactive Form Validation
+Developed a registration form with JavaScript validation for name, email, phone and password.
 
-Description:
-Developed a responsive landing page and an interactive form with validation using JavaScript.
+## Technologies Used
+HTML  
+CSS  
+JavaScript  
 
-Developed By:
+## Author
 Kasha Sampath
+
+## GitHub Repository
+Frontend Internship Tasks – Codveda Technologies
